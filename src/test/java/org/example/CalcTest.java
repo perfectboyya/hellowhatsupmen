@@ -1,13 +1,29 @@
 package org.example;
 
-import org.junit.jupiter.api.Assertions;
-import org.junit.jupiter.api.DisplayName;
-import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.*;
 
 import static org.junit.jupiter.api.Assertions.*;
 
 class CalcTest {
 
+    @BeforeAll
+    public static void start(){
+        System.out.println("Начинаем наше тестирование");
+    }
+
+    @BeforeEach
+    public void cul(){
+        System.out.println("Ну ка что тут");
+    }
+    @AfterAll
+    public static void end() {
+        System.out.println("Все круто, всем пока");
+    }
+
+    @AfterEach
+    public void cull(){
+        System.out.println("красавчик, все получилось");
+    }
     @Test
     @DisplayName("Проверка суммирования 1")
     void sum1() {
