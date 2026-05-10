@@ -26,6 +26,7 @@ class CalcTest {
     }
     @Test
     @DisplayName("Проверка суммирования 1")
+    @Tag("summa")
     void sum1() {
         Calc calc = new Calc();
         int summa;
@@ -34,6 +35,7 @@ class CalcTest {
     }
     @Test
     @DisplayName("Проверка суммирования 2")
+    @Tag("summa")
     void sum2() {
         Calc calc = new Calc();
         int summa;
@@ -42,6 +44,7 @@ class CalcTest {
     }
 
     @Test
+    @Tag("summa")
     @DisplayName("Проверка суммирования 3")
     void sum3() {
         Calc calc = new Calc();
@@ -52,6 +55,7 @@ class CalcTest {
 
     @Test
     @DisplayName("Проверка вычитания 1")
+    @Tag("difference")
     void subtr1() {
         Calc calc = new Calc();
         int difference;
@@ -60,6 +64,7 @@ class CalcTest {
     }
     @Test
     @DisplayName("Проверка вычитания 2")
+    @Tag("difference")
     void subtr2() {
         Calc calc = new Calc();
         int difference;
@@ -68,6 +73,7 @@ class CalcTest {
     }
     @Test
     @DisplayName("Проверка вычитания 3")
+    @Tag("difference")
     void subtr3() {
         Calc calc = new Calc();
         int difference;
