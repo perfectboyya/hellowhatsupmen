@@ -1,6 +1,7 @@
 package org.example;
 
 import org.junit.jupiter.api.Assertions;
+import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
@@ -8,6 +9,7 @@ import static org.junit.jupiter.api.Assertions.*;
 class CalcTest {
 
     @Test
+    @DisplayName("Проверка суммирования 1")
     void sum1() {
         Calc calc = new Calc();
         int summa;
@@ -15,6 +17,7 @@ class CalcTest {
         Assertions.assertEquals(17, summa, "что-то не так");
     }
     @Test
+    @DisplayName("Проверка суммирования 2")
     void sum2() {
         Calc calc = new Calc();
         int summa;
@@ -23,6 +26,7 @@ class CalcTest {
     }
 
     @Test
+    @DisplayName("Проверка суммирования 3")
     void sum3() {
         Calc calc = new Calc();
         int summa;
@@ -31,6 +35,7 @@ class CalcTest {
     }
 
     @Test
+    @DisplayName("Проверка вычитания 1")
     void subtr1() {
         Calc calc = new Calc();
         int difference;
@@ -38,6 +43,7 @@ class CalcTest {
         Assertions.assertEquals(-1, difference, "что-то не так");
     }
     @Test
+    @DisplayName("Проверка вычитания 2")
     void subtr2() {
         Calc calc = new Calc();
         int difference;
@@ -45,6 +51,7 @@ class CalcTest {
         Assertions.assertEquals(3, difference, "что-то не так");
     }
     @Test
+    @DisplayName("Проверка вычитания 3")
     void subtr3() {
         Calc calc = new Calc();
         int difference;
