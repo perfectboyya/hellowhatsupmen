@@ -1,6 +1,8 @@
 package org.example;
 
 import org.junit.jupiter.api.*;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.CsvSource;
 
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -53,6 +55,16 @@ class CalcTest {
         Assertions.assertEquals(39, summa, "что-то не так");
     }
 
+    @ParameterizedTest(name = "#{index} - сложение {0} и {1} ожидаем {2}")
+    @CsvSource({"24, 6, 30", "15, 5, 20"})
+    @Tag("summa")
+    @DisplayName("Проверка суммирования 4")
+    void sum4(int a, int b, int summa) {
+        Calc calc = new Calc();
+        int summs = calc.sum(a, b);
+        Assertions.assertEquals(summa, summs, "что-то не так");
+    }
+
     @Test
     @DisplayName("Проверка вычитания 1")
     @Tag("difference")
@@ -79,5 +91,14 @@ class CalcTest {
         int difference;
         difference = calc.subtr(12, 11);
         Assertions.assertEquals(1, difference, "что-то не так");
+    }
+    @ParameterizedTest(name = "#{index} - вычитаем из {0} число {1} ожидаем {2}")
+    @CsvSource({"24, 6, 18", "15, 5, 10"})
+    @Tag("difference")
+    @DisplayName("Проверка суммирования 4")
+    void subtr4(int a, int b, int difference) {
+        Calc calc = new Calc();
+        int differenc = calc.subtr(a, b);
+        Assertions.assertEquals(difference, differenc, "что-то не так");
     }
 }
